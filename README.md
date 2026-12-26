@@ -2,7 +2,7 @@
 
 朋友當面玩的唬爛派對遊戲。一支手機傳著玩，3 到 10 人，內建 221 題冷知識。
 
-網址：https://wazzabenedict.github.io/momgift/
+網址：https://wazzabenedict.github.io/bluff/
 
 ## 玩法
 
@@ -44,4 +44,4 @@ node --test
 
 ## 這個 repo 的舊內容
 
-這裡原本是「台南媽媽禮地圖」，舊版完整保留在 `backup/mama-gift-map` 分支。
+這個 repo 原本叫 momgift，內容是「台南媽媽禮地圖」，舊版完整保留在 `backup/mama-gift-map` 分支。
